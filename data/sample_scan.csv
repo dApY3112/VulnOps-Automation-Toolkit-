@@ -1,0 +1,6 @@
+host,plugin_name,severity,cve,cvss,port,service,description,solution,first_seen,last_seen,scanner
+10.10.5.10,SMB Signing not required,High,CVE-2016-2118,7.5,445,tcp,SMB signing is not enforced.,Enable SMB signing.,2026-01-03,2026-01-14,Nessus
+10.10.5.10,SMB Signing not required,High,CVE-2016-2118,7.5,445,tcp,Duplicate row example.,Enable SMB signing.,2026-01-03,2026-01-15,Nessus
+10.10.5.11,Outdated OpenSSL,Critical,CVE-2023-0286,9.8,443,https,OpenSSL vulnerable version detected.,Upgrade OpenSSL.,2026-01-10,2026-01-15,OpenVAS
+10.10.5.12,Weak TLS Cipher Suites,Medium,,5.0,443,https,Weak cipher suites enabled.,Disable weak ciphers.,2025-12-20,2026-01-12,Qualys
+ot-plc-01,Default Credentials,High,CVE-2019-1234,8.0,80,http,Default creds on embedded web UI.,Change default credentials.,2026-01-08,2026-01-15,OpenVAS
