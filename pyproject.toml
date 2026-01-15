@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vulnops-toolkit"
+version = "0.1.0"
+description = "Vulnerability follow-up + reporting + audit evidence automation for IT/OT"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "VulnOps Toolkit" }]
+dependencies = [
+  "PyYAML>=6.0.1",
+  "python-dateutil>=2.9.0.post0",
+]
+
+[project.scripts]
+vulnops = "src.vulnops_cli:main"
+
+[tool.setuptools]
+packages = ["src"]

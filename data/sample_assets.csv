@@ -1,0 +1,5 @@
+asset_id,host,env,criticality,owner_team,internet_exposed,data_sensitivity
+A-1001,10.10.5.10,Corporate,Medium,IT-Sec,no,Internal
+A-1002,10.10.5.11,Production,High,Platform-Team,yes,Confidential
+A-1003,10.10.5.12,Dev,Low,Dev-Team,no,Public
+OT-2001,ot-plc-01,OT,High,OT-Engineering,no,Restricted

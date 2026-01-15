@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.python-version
+dist/
+build/
+pip-wheel-metadata/
+*.whl
+*.egg
+.pytest_cache/
+.venv/
+venv/
+ENV/
+.env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Outputs (generated)
+outputs/
+
+# Local logs
+*.log

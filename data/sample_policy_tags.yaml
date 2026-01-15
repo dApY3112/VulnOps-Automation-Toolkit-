@@ -1,0 +1,18 @@
+# Simple policy/tag rules for scoring + SLA
+rules:
+  - tag: OT_high_critical_sla
+    when:
+      env: OT
+      severity: [CRITICAL, HIGH]
+    sla_days: 7
+    add_risk: 5
+
+  - tag: internet_exposed_boost
+    when:
+      internet_exposed: yes
+    add_risk: 10
+
+  - tag: restricted_data_requires_extra_evidence
+    when:
+      data_sensitivity: RESTRICTED
+    add_risk: 5
